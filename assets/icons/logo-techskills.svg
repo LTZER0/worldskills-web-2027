@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" fill="none" role="img" aria-label="TechSkills 2027">
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#1d4ed8"/>
+  <path d="M13 17L19 22L13 27" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 27H28" stroke="#93c5fd" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="48" y="29" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800">TechSkills</text>
+  <text x="155" y="29" fill="#1d4ed8" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800">2027</text>
+</svg>
