@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechSkills Hub — Dashboard responsivo de gestão do evento TechSkills Summit 2027.">
+  <title>TechSkills Hub — Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <header class="app-header">
+      <a href="#visao-geral" class="brand">
+        <img src="../../../assets/icons/logo-techskills.svg" alt="TechSkills 2027" height="34">
+      </a>
+
+      <div class="user-profile">
+        <img src="../../../assets/icons/avatar-1.svg" alt="Foto de perfil de Lucas" class="user-avatar">
+        <span class="user-name">Lucas • Competidor</span>
+      </div>
+    </header>
+
+    <aside class="app-sidebar">
+      <nav aria-label="Menu do painel">
+        <ul class="sidebar-nav">
+          <li><a href="#visao-geral" class="sidebar-link active">Visão Geral</a></li>
+          <li><a href="#estatisticas" class="sidebar-link">Estatísticas</a></li>
+          <li><a href="#galeria" class="sidebar-link">Trilhas &amp; Palcos</a></li>
+          <li><a href="#rodape" class="sidebar-link">Suporte</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="visao-geral" class="app-main">
+      <div class="page-heading">
+        <h1>Visão Geral do Evento</h1>
+        <p>Acompanhe métricas em tempo real e gerencie as trilhas do TechSkills Summit 2027.</p>
+      </div>
+
+      <section id="estatisticas" aria-labelledby="titulo-kpis" class="section-block">
+        <h2 id="titulo-kpis" class="section-title">Indicadores Principais</h2>
+
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <span class="kpi-label">Participantes</span>
+            <strong class="kpi-value">1.240</strong>
+            <span class="kpi-trend">+18% esta semana</span>
+          </article>
+
+          <article class="kpi-card">
+            <span class="kpi-label">Trilhas Ativas</span>
+            <strong class="kpi-value">12</strong>
+            <span class="kpi-trend">3 dias de evento</span>
+          </article>
+
+          <article class="kpi-card">
+            <span class="kpi-label">Projetos Entregues</span>
+            <strong class="kpi-value">86</strong>
+            <span class="kpi-trend">Módulos A, B e C</span>
+          </article>
+
+          <article class="kpi-card">
+            <span class="kpi-label">Taxa de Conclusão</span>
+            <strong class="kpi-value">94%</strong>
+            <span class="kpi-trend">Meta: 90%</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="galeria" aria-labelledby="titulo-galeria" class="section-block">
+        <h2 id="titulo-galeria" class="section-title">Trilhas &amp; Palcos em Destaque</h2>
+
+        <div class="gallery-grid">
+          <article class="track-card track-featured">
+            <img
+              src="../../../assets/images/hero-summit.jpg"
+              alt="Palco principal futurista do TechSkills Summit iluminado em azul"
+              class="track-img"
+            >
+            <div class="track-body">
+              <span class="badge">Destaque</span>
+              <h3>Palco Principal — Keynote</h3>
+              <p>
+                Abertura oficial com arquitetura web moderna, demonstrações ao vivo de performance, acessibilidade e
+                tendências da indústria para 2027.
+              </p>
+              <a href="#visao-geral" class="btn">Gerenciar palco</a>
+            </div>
+          </article>
+
+          <article class="track-card">
+            <img
+              src="../../../assets/images/card-frontend.jpg"
+              alt="Mesa de trabalho com monitor exibindo componentes de interface front-end"
+              class="track-img"
+            >
+            <div class="track-body">
+              <h3>Front-end &amp; UI</h3>
+              <p>HTML5 semântico, CSS Grid, Tailwind v4, acessibilidade WCAG e interfaces reativas com React.</p>
+              <a href="#visao-geral" class="btn">Ver detalhes</a>
+            </div>
+          </article>
+
+          <article class="track-card">
+            <img
+              src="../../../assets/images/card-backend.jpg"
+              alt="Servidores interconectados com fluxo luminoso de dados de APIs back-end"
+              class="track-img"
+            >
+            <div class="track-body">
+              <h3>Back-end Node.js</h3>
+              <p>APIs REST com Express 5, Prisma ORM 7, MySQL, autenticação JWT e proteção contra falhas de segurança.</p>
+              <a href="#visao-geral" class="btn">Ver detalhes</a>
+            </div>
+          </article>
+
+          <article class="track-card">
+            <img
+              src="../../../assets/images/card-docker.jpg"
+              alt="Containers de nuvem organizados simbolizando deploy com Docker"
+              class="track-img"
+            >
+            <div class="track-body">
+              <h3>Docker &amp; Deploy</h3>
+              <p>Docker Compose, proxy reverso com Nginx, Linux CLI e testes E2E automatizados com Cypress.</p>
+              <a href="#visao-geral" class="btn">Ver detalhes</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="rodape" class="app-footer">
+      <p>&copy; 2027 TechSkills Hub — Painel Oficial</p>
+      <ul class="footer-links">
+        <li><a href="#visao-geral">Documentação</a></li>
+        <li><a href="#visao-geral">Suporte Técnico</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
