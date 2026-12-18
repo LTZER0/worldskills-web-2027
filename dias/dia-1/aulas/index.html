@@ -9,14 +9,80 @@
 </head>
 <body>
   <!-- TODO 1: Criar o <header> com logo à esquerda + <nav> (links em <ul>) + botão à direita -->
+    
+  <header>
+    <nav class="navbar">
+      <img src="../../../assets/icons/logo-techskills.svg" alt="logo-techskills">
+
+      <ul>
+        <li><a href="">Sobre</a></li>
+        <li><a href="">Trilhas</a></li>
+        <li><a href="">Inscricao</a></li>
+        <li><a href="" id="participarbtn">Participar</a></li>
+      </ul>
+
+    </nav>
+  </header>
 
   <main>
     <!-- TODO 2: Criar a <section> Hero centralizada com <h1>, parágrafo e 2 botões lado a lado -->
+      
+    <section class="HeroSect">
+      <div class="HeroSectTextPar">
+        <h1>Domine as Tecnologias Web do Futuro</h1>
+        <p>Três dias intensivos de arquitetura moderna, desafios práticos e mentorias ao vivo para desenvolvedores que buscam excelência.</p>
+      </div>
 
-    <!-- TODO 3: Criar a <section> "Trilhas do Evento" com <h2> e 3 <article> cards -->
-    <!-- Lembrete: coloque um texto maior no 2º card e alinhe os 3 botões "Saiba mais" na base! -->
+      <div class="HeroSectBtn">
+        <button class="InscreverBtn">Inscrever-se</button>
+        <button class="programBtn">Ver Programaçao</button>
+      </div>
+    </section>
+
+  <!-- TODO 3: Criar a <section> "Trilhas do Evento" com <h2> e 3 <article> cards -->
+  <!-- Lembrete: coloque um texto maior no 2º card e alinhe os 3 botões "Saiba mais" na base! -->
+      
+    <section class="CardsSect">
+      <h2>Trilhas do Evento</h2>
+
+      <div class="cards">
+
+        <article class="card">
+          <img src="../../../assets/images/card-backend.jpg" alt="" class="ImgCard">
+          <h3>Card 1</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <button class="saibamaisbtn">Saiba Mais</button>
+        </article>
+
+        <article class="card">
+          <img src="../../../assets/images/card-frontend.jpg" alt="" class="ImgCard">
+          <h3>Card 2</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed aspernatur voluptatibus iure assumenda amet saepe quas dicta inventore. Quia, repellendus? Animi voluptatum sequi odit sint eius, id nulla quis aut.</p>
+          <button class="saibamaisbtn">Saiba Mais</button>
+        </article>
+
+        <article class="card">
+          <img src="../../../assets/images/card-docker.jpg" alt="" class="ImgCard">
+          <h3>Card 3</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <button class="saibamaisbtn">Saiba Mais</button>
+        </article>
+
+      </div>
+    </section>
+  
   </main>
 
   <!-- TODO 4: Criar o <footer> com copyright à esquerda e 2 links à direita -->
+
+  <footer>
+    <p>&copy; 2027 TechSkills Summit. Todos os direitos reservados.</p>
+
+    <div class="footerlinks">
+      <a href="">Contato</a>
+      <a href="">Regulamento</a>
+    </div>
+  </footer>
+
 </body>
 </html>
