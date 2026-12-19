@@ -1,7 +1,5 @@
 /* Reset profissional + imagens fluidas */
-*,
-*::before,
-*::after {
+*{
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -19,4 +17,206 @@ body {
   background-color: #f1f5f9;
 }
 
+:root {
+  --Fundo: rgb(255, 255, 255);
+  
+  --Texto-Claro: whitesmoke;
+  --Textos: rgb(30, 30, 30);
+
+  --Cor-Secundaria: rgb(73, 73, 255);
+  --Cor-Destaque: rgb(106, 255, 106);
+}
+
 /* Comece seu CSS Mobile-First com Grid + Media Queries abaixo! */
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 100vh;
+  grid-template-areas: 
+  "header"
+  "aside"
+  "main"
+  "footer";
+}
+
+.app-header {
+  display: grid;
+  grid-area: header;
+  grid-template-columns: 3fr 1fr;
+  justify-content: space-between;
+
+  background-color: rgb(255, 255, 255);
+  padding: 1rem;
+
+  border-bottom: 1px solid gray;
+}
+
+#logotechskills {
+  width: 150px;
+}
+
+#username {
+  color: var(--Textos);
+}
+
+.navbar ul, a{
+  display: grid;
+  justify-content: space-between;
+  text-decoration: none;
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+  color: var(--Texto-Claro);
+
+  font-size: 1rem;
+}
+
+.navbar ul{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.app-sidebar {
+  display: grid;
+  grid-area: aside;
+}
+
+.navbar {
+  background-color: #0f172a;
+  min-height: 30%;
+  padding: 1rem;
+  font-weight: bold;
+
+  border-bottom: 1px solid gray;
+}
+
+.app-main {
+  display: grid;
+  grid-area: main;
+  width: 100%;
+  margin: 0 auto;
+  gap: 28px;
+
+  text-align: left;
+
+  padding: 1rem;
+}
+
+.Kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+  min-height: 30vh;
+  gap: 28px;
+}
+
+.Kpi {
+  background-color: white;
+  border: 1px solid rgb(207, 207, 207);
+  border-radius: 7px;
+
+  padding: 1rem;
+
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1 1 280px;
+}
+
+.active {
+  background-color: var(--Cor-Secundaria);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.kpistile {
+  color: gray;
+}
+
+.kpivalues {
+  color: black;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.galeria {
+  display: grid;  
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 24px;
+}
+
+.foto {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+
+  max-width: 100%;
+}
+
+.foto img {
+  border-radius: 1rem 1rem 0 0;
+}
+
+.saibamaisbtn {
+  padding: 0.8rem;
+  background-color: var(--Cor-Secundaria);
+  border-radius: 0.5rem;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  max-width: 30%;
+
+  margin-top: auto;
+}
+
+.footer {
+  display: grid;
+  grid-area: footer;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  max-width: 100%;
+
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+}
+
+.footer a {
+  color: var(--Cor-Secundaria);
+}
+
+.footer div {
+  display: flex;
+  gap: 18px;
+}
+
+@media (min-width:670px ) {
+  #itemdestaque {
+    display: grid;
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+  grid-template-areas: 
+  "header header"
+  "aside main"
+  "footer footer";
+  }
+
+  .navbar ul{
+    grid-template-columns: 1fr;
+  }
+}

@@ -10,19 +10,120 @@
 <body>
   <!-- Dica: use uma div .app-layout envolvendo header, aside, main e footer para aplicar grid-template-areas! -->
   <div class="app-layout">
+    
     <!-- TODO 1: <header class="app-header"> com logo à esquerda + avatar/nome do usuário à direita -->
+    <header class="app-header">
+      <img src="../../../assets/icons/logo-techskills.svg" alt="Logo TechSkills" id="logotechskills">
 
+      <p id="username">-Nome-</p>
+    </header>
+    
     <!-- TODO 2: <aside class="app-sidebar"> com <nav> e lista de links (Visão Geral, Trilhas, Participantes, Configurações) -->
+    <aside class="app-sidebar">
+      <nav class="navbar">
+        <ul>
+          <li><a href="#sobre" class="active">Visao Geral</a></li>
+          <li><a href="#trilhas">Trilhas</a></li>
+          <li><a href="#galeria">Participantes</a></li>
+          <li><a href="#configs">Configuracoes</a></li>
+        </ul>
+      </nav>
+    </aside>
 
     <main class="app-main">
       <!-- TODO 3: Cabeçalho interno com <h1> (ex: Visão Geral do Evento) -->
+        <div class="TextTitle" id="sobre">
+          <h1>Visao Geral do evento</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <!-- TODO 4: <section> dos 4 KPIs (1 col mobile -> 2 cols tablet -> 4 cols desktop) -->
+        <br>
+        <h2>Indicadores Principais</h2>
+        <section class="Kpis">
 
-      <!-- TODO 4: <section> dos 4 KPIs (1 col mobile -> 2 cols tablet -> 4 cols desktop) -->
+          <div class="Kpi">
+            <div class="kpistile">Participantes</div> 
+            <div class="kpivalues">1.240</div> 
+          </div>
+
+          <div class="Kpi" id="trilhas">
+            <div class="kpistile">Trilhas Ativas</div> 
+            <div class="kpivalues">12</div> 
+          </div>
+
+          <div class="Kpi">
+            <div class="kpistile">Projetos Entregues</div> 
+            <div class="kpivalues">86</div> 
+          </div>
+
+          <div class="Kpi">
+            <div class="kpistile">Taxa de Conclusão</div> 
+            <div class="kpivalues">94%</div>
+          </div>
+
+        </section>
 
       <!-- TODO 5: <section> Galeria de Trilhas com <h2> e 4 <article> (1º card ocupa 2 colunas no desktop!) -->
+        <h2>Trilhas & Palcos em Destaque</h2>
+        
+        <section class="galeria" id="galeria">
+
+          <div class="foto" id="itemdestaque">
+            <img src="../../../assets/images/hero-summit.jpg" alt="Hero Summit Image">
+
+            <div class="titletext">
+              <div><p id="galeriadestaque">Destaque</p></div>
+              <h3>Palco Principal — Keynote</h3>
+              <p>Abertura oficial com arquitetura web moderna, demonstrações ao vivo de performance, acessibilidade e tendências da indústria para 2027.</p>
+            </div>
+
+            <button class="saibamaisbtn">Saiba Mais</button>
+          </div>
+
+          <div class="foto">
+            <img src="../../../assets/images/card-docker.jpg" alt="BackEnd Image">
+
+            <div class="titletext">
+              <h3>Docker & Deploy</h3>
+              <p>Docker Compose, proxy reverso com Nginx, Linux CLI e testes E2E automatizados com Cypress.</p>
+            </div>
+
+            <button class="saibamaisbtn">Saiba Mais</button>
+          </div>
+
+          <div class="foto">
+            <img src="../../../assets/images/card-frontend.jpg" alt="BackEnd Image">
+
+            <div class="titletext">
+              <h3>Front-end & UI</h3>
+              <p>HTML5 semântico, CSS Grid, Tailwind v4, acessibilidade WCAG e interfaces reativas com React.</p>
+            </div>
+
+            <button class="saibamaisbtn">Saiba Mais</button>
+          </div>
+
+          <div class="foto">
+            <img src="../../../assets/images/card-backend.jpg" alt="BackEnd Image">
+
+            <div class="titletext">
+              <h3>Back-end Node.js</h3>
+              <p>APIs REST com Express 5, Prisma ORM 7, MySQL, autenticação JWT e proteção contra falhas de segurança.</p>
+            </div>
+
+            <button class="saibamaisbtn">Saiba Mais</button>
+          </div>
+
+        </section>
     </main>
 
-    <!-- TODO 6: <footer class="app-footer"> com copyright e links -->
+    <footer class="footer">
+      <p>&copy 2027 TechSkills Hub — Painel Oficial</p>
+
+      <div id="configs">
+        <a href="">Documentacao</a>
+        <a href="">Suporte Tecnico</a>
+      </div>
+    </footer>
   </div>
 </body>
 </html>

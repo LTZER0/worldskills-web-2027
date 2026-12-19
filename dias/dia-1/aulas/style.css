@@ -31,6 +31,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
 
   background-color: var(--Fundo);
   border-bottom: 2px solid black;
@@ -81,7 +82,7 @@ ul {
   display: flex;
   flex-direction: column;
 
-  height: 60vh;
+  min-height: 60vh;
 
   margin: auto;
 
@@ -133,7 +134,7 @@ ul {
 .CardsSect {
   display: flex;
   flex-direction: column;
-  height: 60vh;
+  min-height: 60vh;
 
   margin-top: 3rem;
 
@@ -203,9 +204,10 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
 
   margin-top: 4rem;
-  height: 10vh;
+  min-height: 10%;
   padding: 1rem;
 
   background-color: var(--Cor-Secundaria);
