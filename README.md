@@ -48,8 +48,8 @@ Depois do `git push`, avise no chat: **"Subi o dia X, pode corrigir!"** — vou 
 
 ### Fase 1 — Layout, Design, Acessibilidade & Base JS (25% da nota)
 - [x] **Dia 1:** HTML5 Semântico + Box Model + Flexbox (`dias/dia-1`)
-- [ ] **Dia 2:** CSS Grid + Responsividade (Mobile-First) (`dias/dia-2`)
-- [ ] **Dia 3:** CSS Avançado, Animações, Gimp & TailwindCSS v4
+- [x] **Dia 2:** CSS Grid + Responsividade (Mobile-First) (`dias/dia-2`)
+- [ ] **Dia 3:** CSS Avançado, Animações, Gimp & TailwindCSS v4 (`dias/dia-3`)
 - [ ] **Dia 4:** Validação W3C, SEO & Acessibilidade (WCAG + NVDA)
 - [ ] **Dia 5:** Git CLI + Mini-Prova Módulo A (Design)
 - [ ] **Dia 6:** JavaScript Moderno + POO/Herança (`extends`/`super`)

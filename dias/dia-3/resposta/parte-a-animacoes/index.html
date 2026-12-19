@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Palestras ao vivo do TechSkills Summit 2027 com animações CSS modernas.">
+  <title>Palestras ao Vivo — TechSkills 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="topo">
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#topo" class="logo">
+        <img src="../../../../assets/icons/logo-techskills.svg" alt="TechSkills 2027" height="34">
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#topo" class="nav-link">Início</a></li>
+          <li><a href="#palestras" class="nav-link">Palestras</a></li>
+          <li><a href="#rodape" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-tag">Transmissão Oficial</span>
+        <h1>Palestras ao Vivo — TechSkills 2027</h1>
+        <p>
+          Acompanhe os palcos em tempo real com especialistas em Front-end, Node.js e infraestrutura com Docker.
+        </p>
+        <a href="#palestras" class="btn btn-primary">Ver Programação</a>
+      </div>
+    </section>
+
+    <section id="palestras" class="talks-section">
+      <div class="container">
+        <h2 class="section-title">Palcos de Hoje</h2>
+
+        <div class="talks-grid">
+          <article class="talk-card">
+            <div class="talk-media">
+              <img
+                src="../../../../assets/images/card-frontend.jpg"
+                alt="Mesa de trabalho com monitor exibindo componentes de interface front-end"
+                class="talk-img"
+              >
+              <span class="badge badge-live">
+                <span class="live-dot" aria-hidden="true"></span>
+                AO VIVO
+              </span>
+            </div>
+            <div class="talk-body">
+              <h3>Animações &amp; Acessibilidade na Web</h3>
+              <p>Como criar micro-interações fluidas respeitando contraste WCAG e preferências de movimento.</p>
+              <a href="#topo" class="btn btn-secondary">Assistir agora</a>
+            </div>
+          </article>
+
+          <article class="talk-card">
+            <div class="talk-media">
+              <img
+                src="../../../../assets/images/card-backend.jpg"
+                alt="Servidores e conexões luminosas representando APIs back-end em Node.js"
+                class="talk-img"
+              >
+              <span class="badge badge-soon">EM BREVE</span>
+            </div>
+            <div class="talk-body">
+              <h3>APIs Blindadas com Express 5 &amp; Prisma 7</h3>
+              <p>Boas práticas de autenticação JWT, validação rigorosa e modelagem relacional no MySQL.</p>
+              <a href="#topo" class="btn btn-secondary">Definir lembrete</a>
+            </div>
+          </article>
+
+          <article class="talk-card">
+            <div class="talk-media">
+              <img
+                src="../../../../assets/images/card-docker.jpg"
+                alt="Containers em nuvem representando deploy automatizado com Docker"
+                class="talk-img"
+              >
+              <span class="badge badge-recorded">GRAVADO</span>
+            </div>
+            <div class="talk-body">
+              <h3>Deploy Fullstack com Docker &amp; Nginx</h3>
+              <p>Subindo front-end, back-end Node e banco MySQL em segundos com Docker Compose.</p>
+              <a href="#topo" class="btn btn-secondary">Assistir replay</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="rodape" class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2027 TechSkills Summit. Todos os direitos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="#topo">Início</a></li>
+        <li><a href="#palestras">Palestras</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a href="#topo" class="back-to-top" aria-label="Voltar ao topo da página">&uarr; Topo</a>
+</body>
+</html>

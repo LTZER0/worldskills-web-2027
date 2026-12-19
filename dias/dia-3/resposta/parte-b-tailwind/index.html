@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planos e ingressos do TechSkills Summit 2027 feitos com TailwindCSS v4.">
+  <title>Ingressos — TechSkills 2027 (Tailwind v4)</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen antialiased">
+  <main class="max-w-6xl mx-auto px-5 py-16">
+    <header class="text-center max-w-2xl mx-auto mb-14">
+      <span class="inline-block bg-blue-100 text-blue-700 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">
+        TechSkills Summit 2027
+      </span>
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 mb-4">
+        Escolha seu Ingresso
+      </h1>
+      <p class="text-slate-600 text-lg">
+        Garanta sua vaga nas trilhas práticas de Front-end, Back-end Node.js e Docker.
+      </p>
+    </header>
+
+    <section aria-label="Tabela de planos" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+      <article class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm flex flex-col transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+        <h2 class="text-xl font-bold text-slate-900">Estudante</h2>
+        <p class="text-slate-600 text-sm mt-1">Ideal para competidores e estudantes de tecnologia.</p>
+        <p class="text-4xl font-extrabold text-slate-900 mt-6 mb-6">
+          R$ 0 <span class="text-base font-medium text-slate-500">/ evento</span>
+        </p>
+
+        <ul class="space-y-3 text-slate-600 text-sm mb-8">
+          <li>&#10003; Acesso às transmissões ao vivo</li>
+          <li>&#10003; Certificado digital de participação</li>
+          <li>&#10003; Comunidade oficial no Discord</li>
+        </ul>
+
+        <a
+          href="#topo"
+          class="mt-auto block text-center w-full py-3 px-4 rounded-xl font-semibold bg-slate-100 text-slate-900 hover:bg-slate-200 transition focus-visible:outline-3 focus-visible:outline-amber-500"
+        >
+          Inscrever grátis
+        </a>
+      </article>
+
+      <article class="relative bg-white border-2 border-blue-700 rounded-2xl p-8 shadow-xl flex flex-col transition duration-200 hover:-translate-y-1">
+        <span class="absolute -top-3.5 right-6 bg-blue-700 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+          Mais Popular
+        </span>
+
+        <h2 class="text-xl font-bold text-slate-900">Profissional</h2>
+        <p class="text-slate-600 text-sm mt-1">Experiência completa com acesso a todas as trilhas e códigos.</p>
+        <p class="text-4xl font-extrabold text-blue-700 mt-6 mb-6">
+          R$ 190 <span class="text-base font-medium text-slate-500">/ evento</span>
+        </p>
+
+        <ul class="space-y-3 text-slate-600 text-sm mb-8">
+          <li>&#10003; Tudo do plano Estudante</li>
+          <li>&#10003; Gravações vitalícias em Full HD</li>
+          <li>&#10003; Repositórios completos dos workshops</li>
+          <li>&#10003; Correção de 1 projeto prático</li>
+        </ul>
+
+        <a
+          href="#topo"
+          class="mt-auto block text-center w-full py-3 px-4 rounded-xl font-semibold bg-blue-700 text-white hover:bg-blue-800 transition focus-visible:outline-3 focus-visible:outline-amber-500"
+        >
+          Garantir Profissional
+        </a>
+      </article>
+
+      <article class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm flex flex-col transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+        <h2 class="text-xl font-bold text-slate-900">VIP Mentoria</h2>
+        <p class="text-slate-600 text-sm mt-1">Acompanhamento individual com avaliadores e arquitetos.</p>
+        <p class="text-4xl font-extrabold text-slate-900 mt-6 mb-6">
+          R$ 390 <span class="text-base font-medium text-slate-500">/ evento</span>
+        </p>
+
+        <ul class="space-y-3 text-slate-600 text-sm mb-8">
+          <li>&#10003; Tudo do plano Profissional</li>
+          <li>&#10003; 2 sessões de mentoria 1-a-1</li>
+          <li>&#10003; Simulado avaliado no padrão WorldSkills</li>
+          <li>&#10003; Kit exclusivo do evento</li>
+        </ul>
+
+        <a
+          href="#topo"
+          class="mt-auto block text-center w-full py-3 px-4 rounded-xl font-semibold bg-slate-900 text-white hover:bg-slate-800 transition focus-visible:outline-3 focus-visible:outline-amber-500"
+        >
+          Quero ser VIP
+        </a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
