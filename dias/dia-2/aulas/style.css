@@ -74,7 +74,7 @@ body {
 
 .navbar ul{
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1fr 1fr;
 }
 
 .app-sidebar {
@@ -143,7 +143,7 @@ body {
 
 .galeria {
   display: grid;  
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 
   gap: 24px;
 }
@@ -199,16 +199,15 @@ body {
 }
 
 @media (min-width:670px ) {
-  #itemdestaque {
-    display: grid;
-    grid-column: span 2;
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (min-width: 1024px) {
   .app-layout {
   display: grid;
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 200px 1fr;
   min-height: 100vh;
   grid-template-areas: 
   "header header"
@@ -219,4 +218,17 @@ body {
   .navbar ul{
     grid-template-columns: 1fr;
   }
+
+  .galeria {
+    grid-template-columns: repeat(4, 1fr);
+
+    /* nao sei ´porque, mas nao ta ficando 4 cards... */
+  }
+
+  #itemdestaque {
+    display: grid;
+    grid-column: span 2;
+  }
 }
+
+/* ta faltando os Hovers... */
