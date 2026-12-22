@@ -199,7 +199,7 @@ body {
   border-radius: 1rem;
 }
 
-.bloco img {
+.blocoimg {
   width: 100%;
   object-fit: cover;
   border-radius: 1rem 1rem 0 0;
@@ -303,7 +303,7 @@ body {
   box-shadow: 5px 5px 50px rgb(189, 188, 188);
   background-color: white;
 
-  &:hover .blocoimg {
+  & .blocoimg {
     transform: scale(1.06);
   }
 }
@@ -351,4 +351,8 @@ a:focus-visible {
     opacity: 1;
     transform: translateY(-5px);
   }
+}
+
+#topobtn {
+  z-index: 90;
 }
