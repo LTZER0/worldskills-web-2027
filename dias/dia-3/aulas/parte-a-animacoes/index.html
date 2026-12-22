@@ -8,18 +8,100 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="topo">
+<div class="pagina">
   <!-- TODO 1: <header class="site-header"> com position: sticky no topo (logo + nav links) -->
+  <header class="header" id="topo">
+    <div>
+      <a href="#aovivo"><img src="../../../../assets/icons/logo-techskills.svg" alt="Logo TechSkills"></a>
+    </div>
+    <nav class="navbar">
+      <ul class="links">
+        <li><a href="#topo">Saiba Mais</a></li>
+        <li><a href="#topo">Eventos</a></li>
+        <li><a href="#topo">Participe</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="conteudo">
 
-  <main>
     <!-- TODO 2: <section class="hero"> com texto animado via @keyframes fadeInUp -->
+    <section class="hero">
+      <p id="oficial">Transmissão Oficial</p>
+      <h1>Palestras ao Vivo — TechSkills 2027</h1>
+      <p>Acompanhe os palcos em tempo real com especialistas em Front-end, Node.js e infraestrutura com Docker.</p>
+      <a href="#palestras">Ver Programação</a>
+    </section>
 
     <!-- TODO 3: <section id="palestras"> com <h2> e 3 <article class="talk-card"> -->
     <!-- Dica: caminhos das imagens aqui têm 4 níveis: ../../../../assets/images/card-frontend.jpg -->
     <!-- Coloque um selo position: absolute sobre cada foto (e bolinha pulsando no card AO VIVO!) -->
+    <section id="palestras">
+      <div class="blocos">
+        <article class="bloco">
+          <div class="blocoimg">
+            <img src="../../../../assets/images/card-frontend.jpg" alt="Card FrontEnd">
+          </div>
+
+          <div class="blococontent">
+            <h2>Animações & Acessibilidade na Web</h2>
+            <p>Como criar micro-interações fluidas respeitando contraste WCAG e preferências de movimento.</p>
+            <button>Assistir Agora</button>
+          </div>
+
+          <div class="cardabsoluto" id="aovivo">
+            <div class="bolinhapulsando"></div>
+            <p>AO VIVO</p>
+          </div>
+        </article>
+
+        <article class="bloco">
+
+          <div class="blocoimg">
+            <img src="../../../../assets/images/card-backend.jpg" alt="Card BackEnd">
+          </div>
+
+          <div class="blococontent">
+            <h2>APIs Blindadas com Express 5 & Prisma 7</h2>
+            <p>Boas práticas de autenticação JWT, validação rigorosa e modelagem relacional no MySQL.</p>
+            <button>Definir Lembrete</button>
+          </div>
+
+         <div class="cardabsoluto" id="embreve">
+            <p>EM BREVE</p>
+          </div>
+        </article>
+
+        <article class="bloco">
+          <div class="blocoimg">
+            <img src="../../../../assets/images/card-docker.jpg" alt="Card Docker">
+          </div>
+
+          <div class="blococontent">
+            <h2>Deploy Fullstack com Docker & Nginx</h2>
+            <p>Subindo front-end, back-end Node e banco MySQL em segundos com Docker Compose.</p>
+            <button>Assistir Replay</button>
+          </div>
+
+          <div class="cardabsoluto" id="gravado">
+            <p>GRAVADO</p>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
 
   <!-- TODO 4: <footer> semântico com &copy; e links com href válidos -->
+  <footer class="footer">
+    <p>&copy; Todos os direitos reservados a TechSkills 2027</p>
+    <ul>
+      <li><a href="#topo">Calendario</a></li>
+      <li><a href="#topo">Ver Mais</a></li>
+    </ul>
+    
+  </footer>
 
+  <a href="#topo" id="topobtn">⬆ TOPO</a>
   <!-- TODO 5: Link flutuante <a href="#topo" class="back-to-top">↑ Topo</a> com position: fixed -->
+</div>
 </body>
 </html>
