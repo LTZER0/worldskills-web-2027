@@ -50,8 +50,8 @@ Depois do `git push`, avise no chat: **"Subi o dia X, pode corrigir!"** — vou 
 - [x] **Dia 1:** HTML5 Semântico + Box Model + Flexbox (`dias/dia-1`)
 - [x] **Dia 2:** CSS Grid + Responsividade (Mobile-First) (`dias/dia-2`)
 - [ ] **Dia 3:** CSS Avançado, Animações, Gimp & TailwindCSS v4 (`dias/dia-3`)
-- [ ] **Dia 4:** Validação W3C, SEO & Acessibilidade (WCAG + NVDA)
-- [ ] **Dia 5:** Git CLI + Mini-Prova Módulo A (Design)
+- [x] **Dia 4:** Validação W3C, SEO & Acessibilidade (WCAG + NVDA) (`dias/dia-4`)
+- [ ] **Dia 5:** Git CLI + Mini-Prova Módulo A (Design) (`dias/dia-5`)
 - [ ] **Dia 6:** JavaScript Moderno + POO/Herança (`extends`/`super`)
 - [ ] **Dia 7:** DOM, Eventos, `localStorage` & `async`/`await` + `fetch`
 

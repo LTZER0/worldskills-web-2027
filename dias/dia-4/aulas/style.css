@@ -1,0 +1,236 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #334155;
+  background-color: #f8fafc;
+}
+
+:root {
+  --TextoGrafite: rgb(30, 30, 30);
+  --TextoClaro: whitesmoke;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+:focus-visible {
+  outline: 4px solid orange;
+  outline-offset: 5px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topo {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.topo img {
+  height: 34px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--TextoGrafite);
+  font-weight: 600;
+}
+
+.hero {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.509)),
+  url("../../../assets/images/hero-summit.jpg") center / cover no-repeat;
+  
+  padding: 88px 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  margin-bottom: 12px;
+}
+
+.hero-sub {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  color: #cbd5e1;
+}
+
+.cta {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #60a5fa; /* BUG: contraste baixo com texto branco! */
+  color: var(--TextoGrafite);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+}
+
+.secao {
+  padding: 64px 0;
+}
+
+.secao-alt {
+  background-color: #e2e8f0;
+}
+
+.secao h4,
+.secao h1 {
+  font-size: 1.75rem;
+  color: #0f172a;
+  margin-bottom: 28px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.texto-fraco {
+  color: var(--TextoGrafite); /* BUG: baixo contraste em fundo branco/cinza! */
+  font-size: 0.9rem;
+}
+
+.link-card {
+  margin-top: auto;
+  color: var(--TextoGrafite); /* BUG: baixo contraste em fundo branco! */
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mentor {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+}
+
+.mentor img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+}
+
+.form-wrap {
+  max-width: 600px;
+}
+
+.form-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo input[type="text"],
+.campo select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.dica {
+  color: var(--TextoGrafite); /* BUG: baixo contraste! */
+  font-size: 0.8rem; /* BUG: pequeno demais */
+}
+
+.btn-falso {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rodape {
+  background-color: #0f172a;
+  color: #475569; /* BUG: baixo contraste em fundo escuro! */
+  padding: 28px 0;
+}
+
+.rodape-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rodape a {
+  color: var(--TextoClaro); /* BUG: baixo contraste em fundo escuro! */
+  text-decoration: none;
+}
