@@ -16,3 +16,90 @@ img {
 }
 
 /* Comece suas variáveis :root, skip-link, layout Mobile-First, Grid, position e animações abaixo! */
+
+:root {
+  --Primaria: rgb(81, 165, 255);
+  --Secundaria: rgb(50, 0, 114);
+
+  --BordaPrimaria: rgb(27, 137, 255);
+  --BordaSecundaria: rgb(43, 1, 98);
+  --Hover: rgb(81, 119, 255);
+
+  --TextoClaro: white;
+  --TextoEscuro: rgb(31, 31, 31);
+}
+
+.skip-link {
+  position: absolute;
+  padding: 18px;
+  background-color: var(--Secundaria);
+  color: var(--TextoClaro);
+  left: 10px;
+  border: 5px solid var(--BordaSecundaria);
+  border-radius: 20px;
+
+  top: -100px;
+
+  font-weight: 600;
+}
+
+.skip-link:focus-visible {
+  top: 28px;
+  z-index: 200;
+
+  outline: 4px solid orange;
+  outline-offset: 3px;
+}
+
+a{ text-decoration: none; }
+
+.pagina {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "navegacao"
+  "conteudo-principal"
+  "formulario"
+  "footer";
+}
+
+#conteudo-principal{grid-area: conteudo-principal;}
+.formulario{grid-area: formulario;}
+.footer{grid-area: footer;}
+
+.navegacao {
+  grid-area: navegacao;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  min-height: 20%;
+
+  position: sticky;
+  top: 0;
+
+  background-color: white;
+  padding: 12px 8px;
+
+  & a {
+    color: var(--TextoEscuro);
+    font-size: 1.2rem;
+
+    &:hover {
+      color: var(--Primaria);
+      text-decoration: underline;
+    }
+  }
+
+  & img {
+    width: 200px;
+  }
+
+  & li {
+    list-style: none;
+  }
+}
+
+.navbar ul {
+  display: flex;
+  gap: 12px;
+}

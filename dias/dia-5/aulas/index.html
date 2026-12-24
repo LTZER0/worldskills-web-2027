@@ -3,12 +3,138 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- TODO: title, meta description, Open Graph (og:*) e JSON-LD opcional -->
+  <meta
+    name="description"
+    content="Participe do TechSkills Summit 2027 em 24 de janeiro: trilhas práticas de Front-end, Node.js, Prisma, MySQL e Docker com especialistas. Inscreva-se."
+  >
+  <meta property="og:title" content="TechSkills Summit 2027">
+  <meta property="og:description" content="Trilhas práticas de Front-end, Back-end Node.js e Docker com especialistas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="../../../assets/images/hero-summit.jpg">
+  <link rel="canonical" href="https://techskills2027.example.com/">
   <title>TechSkills Conf 2027</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="topo">
+<div class="pagina">
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteudo</a>
+
+  <header class="navegacao">
+    <a href="#conteudo-principal"><img src="../../../assets/icons/logo-techskills.svg" alt="Logo da TechSkills 2027"></a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#conteudo-principal">Inicio</a></li>
+        <li><a href="#cards">Eventos</a></li>
+        <li><a href="#especialistas">Especialistas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <h1>TechSkills 2027</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore suscipit rerum consequuntur eaque odit magnam dolorum dolor quasi rem!</p>
+      <a href="#especialistas">Ver Mais</a>
+    </section>
+
+    <section class="cards">
+      <h2>Eventos TechSkills</h2>
+
+      <article class="card">
+        <img src="../../../assets/images/hero-summit.jpg" alt="Foto do evento geral, a imagem da Hero Summit">
+
+        <div class="informaçoes-card">
+          <h3>Hero Summit</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#especialistas">Saiba Mais</a>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <img src="../../../assets/images/card-frontend.jpg" alt="Foto do evento de front end">
+
+        <div class="informaçoes-card">
+          <h3>Front-End</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#especialistas">Saiba Mais</a>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <img src="../../../assets/images/card-backend.jpg" alt="Foto do evento de Back End">
+
+        <div class="informaçoes-card">
+          <h3>Back-End</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#especialistas">Saiba Mais</a>
+        </div>
+        
+      </article>
+
+      <article class="card">
+        <img src="../../../assets/images/card-docker.jpg" alt="Foto do evento de Docker">
+
+        <div class="informaçoes-card">
+          <h3>Docker</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <a href="#especialistas">Saiba Mais</a>
+        </div>
+        
+      </article>
+    </section>
+  </main>
+
+  <section class="formulario">
+    <form action="" id="forms">
+      <label for="username">Nome do usuario:</label>
+      <input type="text" id="username" name="username">
+
+      <label for="email">Email: </label>
+      <input type="email" name="email" id="email">
+
+      <fieldset>
+        <legend>Escolha sua trilha</legend>
+
+        <div>
+          <input type="radio" name="trilha" id="FrontEnd">
+          <label for="trilha">Front-End</label>
+        </div>
+
+        <div>
+          <input type="radio" name="trilha" id="BackEnd">
+          <label for="trilha">Back-End</label>
+        </div>
+
+        <div>
+          <input type="radio" name="trilha" id="Docker">
+          <label for="trilha">Docker</label>
+        </div>
+
+        <p>A Distancia?</p>
+        <div>
+          <input type="radio" name="escolha" id="escolhapresencial">
+          <label for="escolha">Presencial</label>
+        </div>
+
+        <div>
+          <input type="radio" name="escolha" id="escolhaonline">
+          <label for="escolha">Online</label>
+        </div>
+      </fieldset>
+
+      <button type="submit" id="submitbtn">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; Todos os direitos reservados a TechSkills 2027</p>
+    <a href="#topo">Voltar ao topo</a>
+  </footer>
   <!-- TODO: Construa toda a Mini-Prova do Módulo A conforme o DESAFIO.md! -->
   <!-- Dica: comece pelo Skip Link, depois <header>, <main>, <footer> e botão topo. -->
+</div>
 </body>
 </html>
