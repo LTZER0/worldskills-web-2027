@@ -166,7 +166,6 @@ a{ text-decoration: none; }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 
-  min-width: 70%;
   animation: surgir 0.5s ease;
 }
 
@@ -177,7 +176,7 @@ a{ text-decoration: none; }
 
   animation: surgir 0.5s ease;
   
-  max-width: 50%;
+  min-width: 50%;
   
   margin: 40px;
 
