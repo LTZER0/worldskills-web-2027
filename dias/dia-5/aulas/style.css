@@ -74,7 +74,6 @@ a{ text-decoration: none; }
   grid-template-columns: 1fr;
   grid-template-areas: "navegacao"
   "conteudo-principal"
-  "formulario"
   "footer";
 
   max-width: 100%;
@@ -82,7 +81,6 @@ a{ text-decoration: none; }
 }
 
 #conteudo-principal{grid-area: conteudo-principal;}
-.formulario {grid-area: formulario;}
 .footer{grid-area: footer;}
 
 .navegacao {

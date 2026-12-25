@@ -51,8 +51,8 @@ Depois do `git push`, avise no chat: **"Subi o dia X, pode corrigir!"** — vou 
 - [x] **Dia 2:** CSS Grid + Responsividade (Mobile-First) (`dias/dia-2`)
 - [ ] **Dia 3:** CSS Avançado, Animações, Gimp & TailwindCSS v4 (`dias/dia-3`)
 - [x] **Dia 4:** Validação W3C, SEO & Acessibilidade (WCAG + NVDA) (`dias/dia-4`)
-- [ ] **Dia 5:** Git CLI + Mini-Prova Módulo A (Design) (`dias/dia-5`)
-- [ ] **Dia 6:** JavaScript Moderno + POO/Herança (`extends`/`super`)
+- [x] **Dia 5:** Git CLI + Mini-Prova Módulo A (Design) (`dias/dia-5`)
+- [ ] **Dia 6:** JavaScript Moderno + POO/Herança (`extends`/`super`) (`dias/dia-6`)
 - [ ] **Dia 7:** DOM, Eventos, `localStorage` & `async`/`await` + `fetch`
 
 ### Fase 2 — Back-end Node.js, Express 5, Prisma 7 & MySQL (40% da nota)
